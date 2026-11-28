@@ -13,7 +13,7 @@ cd Laboratorio-06
 python main.py
 ```
 
-Requiere Python 3.8 o superior. No usa bibliotecas externas (solo `datetime`).
+Requiere Python 3.8 o superior. No usa bibliotecas externas (solo `datetime`, `json` y `pathlib`).
 
 ## Estructura
 
@@ -24,6 +24,7 @@ Requiere Python 3.8 o superior. No usa bibliotecas externas (solo `datetime`).
 | `prestamos.py` | Préstamos y devoluciones |
 | `validaciones.py` | Funciones reutilizables de validación |
 | `reportes.py` | Disponibilidad por categoría |
+| `persistencia.py` | Guardar y recuperar los datos en `datos_labtech.json` |
 
 ## Reglas del sistema
 
@@ -31,7 +32,7 @@ Requiere Python 3.8 o superior. No usa bibliotecas externas (solo `datetime`).
 - No se puede prestar un equipo ya marcado como "Prestado".
 - Ningún dato obligatorio puede quedar vacío (se vuelve a solicitar).
 - La fecha del préstamo usa el formato `dd/mm/aaaa`.
-- Los datos se guardan en memoria; se reinician al cerrar el programa.
+- Los datos se guardan en `datos_labtech.json` tras registrar, prestar o devolver, y se recuperan al abrir el programa. Si el archivo no existe o está dañado, se carga el inventario de ejemplo.
 
 ## Pruebas obligatorias
 
@@ -43,3 +44,4 @@ Requiere Python 3.8 o superior. No usa bibliotecas externas (solo `datetime`).
 | Dato vacío | Nombre vacío | Solicitar nuevamente |
 | Devolución | LAP-001 prestado | Estado vuelve a Disponible |
 | Listado por categoría | Laptops | Mostrar cantidad disponible |
+| Persistencia | Prestar LAP-001, cerrar y reabrir | LAP-001 sigue en estado Prestado |
