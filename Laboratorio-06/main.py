@@ -11,6 +11,7 @@ from equipos import (
 )
 from prestamos import registrar_prestamo, devolver_equipo
 from reportes import consultar_disponibilidad_por_categoria
+from persistencia import cargar_datos, guardar_datos   # CAMBIO 1: nuevo import
 
 
 def mostrar_menu():
@@ -30,7 +31,11 @@ def mostrar_menu():
 
 def main():
     """Bucle principal: muestra el menú y llama a la función elegida."""
-    cargar_equipos_iniciales()
+    # CAMBIO 2: primero se intenta recuperar el archivo JSON;
+    # si no existe (primera ejecución), se carga el inventario de ejemplo.
+    if not cargar_datos():
+        cargar_equipos_iniciales()
+
     acciones = {
         "1": registrar_equipo,
         "2": registrar_prestamo,
@@ -54,6 +59,9 @@ def main():
             print("  [ERROR] Opción no válida. Elija un número del 1 al 7.")
         else:
             accion()
+            # CAMBIO 3: tras registrar, prestar o devolver se guarda en el JSON
+            if opcion in ("1", "2", "3"):
+                guardar_datos()
 
 
 if __name__ == "__main__":
