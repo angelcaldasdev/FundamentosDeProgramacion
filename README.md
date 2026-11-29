@@ -72,7 +72,7 @@ FundamentosDeProgramacion/
     ├── validaciones.py
     ├── datos_labtech.json
     └── README.md
-
+```
 *La estructura se actualizará conforme se incorporen nuevos ejercicios.*
 
 ## ▶️ Ejecución de los ejercicios
