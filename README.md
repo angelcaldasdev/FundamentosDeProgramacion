@@ -1,6 +1,6 @@
 # 💻 Fundamentos de Programación | UPN
 
-Repositorio académico que reúne el desarrollo de ejercicios, prácticas y laboratorios correspondientes al curso de **Fundamentos de Programación** de la Universidad Privada del Norte (UPN).
+Repositorio académico que reúne el desarrollo de ejercicios, prácticas y laboratorios correspondientes al curso de **Fundamentos de Programación** de la **Universidad Privada del Norte (UPN)**.
 
 Este espacio tiene como finalidad documentar mi aprendizaje, fortalecer mis habilidades de programación y aplicar los conceptos fundamentales mediante ejercicios prácticos.
 
@@ -15,8 +15,9 @@ Este espacio tiene como finalidad documentar mi aprendizaje, fortalecer mis habi
 ## 🛠️ Tecnologías y herramientas
 
 | Tecnología / Herramienta | Aplicación |
-|---|---|
-| Python | Desarrollo de ejercicios y laboratorios. |
+| :--- | :--- |
+| Python | Desarrollo de ejercicios y laboratorios modulares. |
+| JSON / Archivos planos | Persistencia y almacenamiento estructurado de datos. |
 | Visual Studio Code | Entorno de desarrollo. |
 | Git | Control de versiones. |
 | GitHub | Almacenamiento y documentación de proyectos. |
@@ -28,9 +29,12 @@ Este espacio tiene como finalidad documentar mi aprendizaje, fortalecer mis habi
 Los ejercicios se organizan en carpetas independientes para facilitar su identificación, ejecución y mantenimiento.
 
 | Laboratorio | Tema | Estado |
-|---|---|---|
-| Laboratorio 05 | Persistencia de datos con archivos de texto y binarios | ✅ Completado |
-| Próximos laboratorios | Nuevos ejercicios y prácticas del curso | 🔄 En desarrollo |
+| :--- | :--- | :--- |
+| **Laboratorio 02** | Funciones y modularidad: Sistema de orientación y registro de atenciones | ✅ Completado |
+| **Laboratorio 03** | Arreglos y procesamiento de datos lineales: Listas, matrices 3x3 y ordenamiento (Burbuja y Selección) | ✅ Completado |
+| **Laboratorio 05** | Persistencia de datos con archivos de texto y binarios | ✅ Completado |
+| **Laboratorio 06** | Persistencia de datos con JSON y gestión modular de préstamos (LabTech) | ✅ Completado |
+| **Próximos laboratorios** | Nuevos ejercicios y prácticas del curso | 🔄 En desarrollo |
 
 ## 📂 Estructura del proyecto
 
@@ -38,19 +42,36 @@ Los ejercicios se organizan en carpetas independientes para facilitar su identif
 FundamentosDeProgramacion/
 │
 ├── README.md
+├── .gitignore
+│
+├── Laboratorio-02/
+│   ├── main.py
+│   ├── atenciones.py
+│   ├── validaciones.py
+│   └── README.md
+│
+├── Laboratorio-03/
+│   ├── main.py
+│   ├── etapa1_unidimensional.py
+│   ├── etapa2_matriz.py
+│   ├── etapa3_operaciones.py
+│   ├── etapa4_ordenamiento.py
+│   └── README.md
 │
 ├── Laboratorio-05/
 │   ├── laboratorio5.py
 │   ├── contactos.txt
-│   ├── contactos.dat
-│   └── README.md
+│   └── contactos.dat
 │
-├── Laboratorio-06/
-│   └── ...
-│
-└── Laboratorio-07/
-    └── ...
-```
+└── Laboratorio-06/
+    ├── main.py
+    ├── equipos.py
+    ├── prestamos.py
+    ├── persistencia.py
+    ├── reportes.py
+    ├── validaciones.py
+    ├── datos_labtech.json
+    └── README.md
 
 *La estructura se actualizará conforme se incorporen nuevos ejercicios.*
 
@@ -58,31 +79,22 @@ FundamentosDeProgramacion/
 
 Para ejecutar los programas desarrollados en Python:
 
-1. Clonar o descargar este repositorio.
+1. Clonar o descargar este repositorio: `git clone https://github.com/angelcaldasdev/FundamentosDeProgramacion.git`
 2. Abrir la carpeta del laboratorio correspondiente en Visual Studio Code.
 3. Verificar que Python esté instalado y configurado.
-4. Abrir la terminal y ejecutar el archivo correspondiente.
-
-Ejemplo:
-
-```bash
-python laboratorio5.py
-```
+4. Abrir la terminal dentro de la carpeta del laboratorio y ejecutar el archivo principal: `python main.py` *(en el caso del Laboratorio 05, ejecutar `python laboratorio5.py`)*.
 
 ## 📖 Aprendizaje continuo
 
 Cada laboratorio representa una oportunidad para fortalecer mis conocimientos, experimentar con nuevas soluciones y mejorar progresivamente mis habilidades como desarrollador.
 
-Este repositorio refleja mi proceso de aprendizaje en Ingeniería de Sistemas Computacionales y constituye una base para seguir avanzando hacia mi objetivo profesional como **Full Stack Developer**.
+Este repositorio refleja mi proceso de aprendizaje en **Ingeniería de Sistemas Computacionales** y constituye una base para seguir avanzando hacia mi objetivo profesional como **Full Stack Developer**.
 
 ---
 
-**Autor:** Ángel Caldas Ocmín
-
-**Universidad:** Universidad Privada del Norte (UPN)
-
-**Curso:** Fundamentos de Programación
-
+**Autor:** Ángel Rafael Caldas Ocmín  
+**Universidad:** Universidad Privada del Norte (UPN)  
+**Curso:** Fundamentos de Programación  
 **GitHub:** [@angelcaldasdev](https://github.com/angelcaldasdev)
 
 🚀 *Aprendiendo, practicando y construyendo conocimiento línea por línea.*
