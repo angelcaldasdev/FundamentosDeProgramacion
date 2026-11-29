@@ -16,8 +16,8 @@ Este espacio tiene como finalidad documentar mi aprendizaje, fortalecer mis habi
 
 | Tecnología / Herramienta | Aplicación |
 | :--- | :--- |
-| Python | Desarrollo de ejercicios y laboratorios modulares. |
-| JSON / Archivos planos | Persistencia y almacenamiento estructurado de datos. |
+| Python | Desarrollo de ejercicios, algoritmos y laboratorios modulares. |
+| JSON / Archivos planos y binarios | Persistencia y almacenamiento estructurado de datos. |
 | Visual Studio Code | Entorno de desarrollo. |
 | Git | Control de versiones. |
 | GitHub | Almacenamiento y documentación de proyectos. |
@@ -32,47 +32,60 @@ Los ejercicios se organizan en carpetas independientes para facilitar su identif
 | :--- | :--- | :--- |
 | **Laboratorio 02** | Funciones y modularidad: Sistema de orientación y registro de atenciones | ✅ Completado |
 | **Laboratorio 03** | Arreglos y procesamiento de datos lineales: Listas, matrices 3x3 y ordenamiento (Burbuja y Selección) | ✅ Completado |
+| **Laboratorio 04** | Cadenas de caracteres, listas paralelas y ordenamiento textual | ✅ Completado |
 | **Laboratorio 05** | Persistencia de datos con archivos de texto y binarios | ✅ Completado |
 | **Laboratorio 06** | Persistencia de datos con JSON y gestión modular de préstamos (LabTech) | ✅ Completado |
-| **Próximos laboratorios** | Nuevos ejercicios y prácticas del curso | 🔄 En desarrollo |
+| **Laboratorio 07** | Recursividad: Análisis de entregas digitales y comparación con soluciones iterativas | ✅ Completado |
 
 ## 📂 Estructura del proyecto
 
-```text
-FundamentosDeProgramacion/
-│
-├── README.md
-├── .gitignore
-│
-├── Laboratorio-02/
-│   ├── main.py
-│   ├── atenciones.py
-│   ├── validaciones.py
-│   └── README.md
-│
-├── Laboratorio-03/
-│   ├── main.py
-│   ├── etapa1_unidimensional.py
-│   ├── etapa2_matriz.py
-│   ├── etapa3_operaciones.py
-│   ├── etapa4_ordenamiento.py
-│   └── README.md
-│
-├── Laboratorio-05/
-│   ├── laboratorio5.py
-│   ├── contactos.txt
-│   └── contactos.dat
-│
-└── Laboratorio-06/
-    ├── main.py
-    ├── equipos.py
-    ├── prestamos.py
-    ├── persistencia.py
-    ├── reportes.py
-    ├── validaciones.py
-    ├── datos_labtech.json
-    └── README.md
-```
+    FundamentosDeProgramacion/
+    │
+    ├── README.md
+    ├── .gitignore
+    │
+    ├── Laboratorio-02/
+    │   ├── main.py
+    │   ├── atenciones.py
+    │   ├── validaciones.py
+    │   └── README.md
+    │
+    ├── Laboratorio-03/
+    │   ├── main.py
+    │   ├── etapa1_unidimensional.py
+    │   ├── etapa2_matriz.py
+    │   ├── etapa3_operaciones.py
+    │   ├── etapa4_ordenamiento.py
+    │   └── README.md
+    │
+    ├── Laboratorio-04/
+    │   ├── main.py
+    │   ├── cadenas.py
+    │   ├── paralelas.py
+    │   ├── usuarios.py
+    │   └── README.md
+    │
+    ├── Laboratorio-05/
+    │   ├── laboratorio5.py
+    │   ├── contactos.txt
+    │   └── contactos.dat
+    │
+    ├── Laboratorio-06/
+    │   ├── main.py
+    │   ├── equipos.py
+    │   ├── prestamos.py
+    │   ├── persistencia.py
+    │   ├── reportes.py
+    │   ├── validaciones.py
+    │   ├── datos_labtech.json
+    │   └── README.md
+    │
+    └── Laboratorio-07/
+        ├── main.py
+        ├── entregas.py
+        ├── comparacion.py
+        └── README.md
+
 *La estructura se actualizará conforme se incorporen nuevos ejercicios.*
 
 ## ▶️ Ejecución de los ejercicios
